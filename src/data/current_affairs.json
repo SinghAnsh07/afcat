@@ -1,0 +1,107 @@
+[
+  {
+    "id": "CA_2026_01",
+    "month": "August 2026",
+    "category": "Defence",
+    "title": "IAF Conducts Joint Exercise Tarang Shakti 2026",
+    "summary": "The Indian Air Force organized Exercise Tarang Shakti, a multinational air exercise featuring global air forces, aiming to foster interoperability and strategic partnerships.",
+    "oneLiner": "Tarang Shakti 2026 is India's premier multinational air combat exercise.",
+    "difficulty": "Medium",
+    "afcatImportance": "Critical",
+    "mcq": {
+      "question": "Which multinational air exercise was conducted by the Indian Air Force in 2026?",
+      "options": [
+        "Tarang Shakti",
+        "Desert Knight",
+        "Gaganshakti",
+        "Garuda"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Exercise Tarang Shakti is the largest multinational air exercise hosted by the IAF."
+    }
+  },
+  {
+    "id": "CA_2026_02",
+    "month": "July 2026",
+    "category": "Space",
+    "title": "ISRO Successfully Launches Gaganyaan Crew Module Test Flight",
+    "summary": "ISRO achieved a critical milestone towards India's human spaceflight program by executing a successful abort test of the Gaganyaan crew module.",
+    "oneLiner": "Gaganyaan is India's maiden human spaceflight mission.",
+    "difficulty": "Easy",
+    "afcatImportance": "Critical",
+    "mcq": {
+      "question": "What is the name of India's first human spaceflight mission?",
+      "options": [
+        "Gaganyaan",
+        "Chandrayaan",
+        "Aditya-L1",
+        "Shukrayaan"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Gaganyaan is ISRO's mission designed to send human crew into Low Earth Orbit."
+    }
+  },
+  {
+    "id": "CA_2026_03",
+    "month": "June 2026",
+    "category": "Defence",
+    "title": "Akash-NG Missile System System Tests Completed",
+    "summary": "DRDO successfully test-fired the Next-Generation Akash (Akash-NG) surface-to-air missile off the Odisha coast.",
+    "oneLiner": "Akash-NG is a surface-to-air missile system developed by DRDO.",
+    "difficulty": "Medium",
+    "afcatImportance": "High",
+    "mcq": {
+      "question": "Akash-NG is what type of missile system?",
+      "options": [
+        "Surface-to-Air Missile",
+        "Air-to-Air Missile",
+        "Anti-Tank Guided Missile",
+        "Submarine-Launched Ballistic Missile"
+      ],
+      "correctAnswer": "a",
+      "explanation": "Akash-NG (Next Generation) is a medium-range surface-to-air missile system."
+    }
+  },
+  {
+    "id": "CA_2026_04",
+    "month": "May 2026",
+    "category": "Defence",
+    "title": "C-295 Aircraft Manufacturing Plant Inaugurated in Vadodara",
+    "summary": "India's first private sector aircraft manufacturing facility for C-295 military transport aircraft was inaugurated in Vadodara, Gujarat by Tata Advanced Systems and Airbus.",
+    "oneLiner": "C-295 aircraft are being manufactured in Vadodara, Gujarat.",
+    "difficulty": "Medium",
+    "afcatImportance": "Critical",
+    "mcq": {
+      "question": "Where is the C-295 military aircraft manufacturing facility located in India?",
+      "options": [
+        "Vadodara, Gujarat",
+        "Bengaluru, Karnataka",
+        "Hyderabad, Telangana",
+        "Nashik, Maharashtra"
+      ],
+      "correctAnswer": "a",
+      "explanation": "The C-295 transport aircraft manufacturing plant is situated in Vadodara, Gujarat."
+    }
+  },
+  {
+    "id": "CA_2026_05",
+    "month": "April 2026",
+    "category": "National",
+    "title": "Chief of Air Staff Announces IAF Vision 2030 Transformation",
+    "summary": "The Chief of the Air Staff outlined IAF's modernization roadmap focusing on indigenous stealth fighters, AI-driven radar networks, and unmanned aerial systems.",
+    "oneLiner": "IAF Vision 2030 emphasizes indigenization and stealth technologies.",
+    "difficulty": "Easy",
+    "afcatImportance": "High",
+    "mcq": {
+      "question": "What is the rank of the administrative head of the Indian Air Force?",
+      "options": [
+        "Chief of the Air Staff (Air Chief Marshal)",
+        "General",
+        "Admiral",
+        "Air Commander"
+      ],
+      "correctAnswer": "a",
+      "explanation": "The head of the Indian Air Force is the Chief of the Air Staff holding the rank of Air Chief Marshal."
+    }
+  }
+]

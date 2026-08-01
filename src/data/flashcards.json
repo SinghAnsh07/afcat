@@ -1,0 +1,66 @@
+[
+  {
+    "id": "FC_01",
+    "category": "Vocabulary",
+    "subject": "English",
+    "front": "UBIQUITOUS",
+    "back": "Meaning: Present, appearing, or found everywhere.\nSynonyms: Omnipresent, Pervasive, Universal.\nAntonyms: Rare, Scarce, Ephemeral.",
+    "mnemonic": "UBI (where) + QUITOUS = found in every location!"
+  },
+  {
+    "id": "FC_02",
+    "category": "Vocabulary",
+    "subject": "English",
+    "front": "PRUDENT",
+    "back": "Meaning: Acting with care and thought for the future.\nSynonyms: Cautious, Judicious, Wise.\nAntonyms: Reckless, Foolish, Impetuous.",
+    "mnemonic": "Prudent student plans ahead wisely!"
+  },
+  {
+    "id": "FC_03",
+    "category": "IAF Commands",
+    "subject": "General Awareness",
+    "front": "Western Air Command HQ",
+    "back": "Location: New Delhi\nRole: Primary combat readiness for northern air space.",
+    "mnemonic": "Capital Delhi = Western Air Command operational hub."
+  },
+  {
+    "id": "FC_04",
+    "category": "IAF Commands",
+    "subject": "General Awareness",
+    "front": "Maintenance Command HQ",
+    "back": "Location: Nagpur, Maharashtra\nRole: Aircraft maintenance, repair, and overhaul.",
+    "mnemonic": "Nagpur is the Maintenance hub of IAF."
+  },
+  {
+    "id": "FC_05",
+    "category": "Quant Formulas",
+    "subject": "Numerical Ability",
+    "front": "Relative Speed Rules",
+    "back": "Same Direction: S_rel = S1 - S2\nOpposite Direction: S_rel = S1 + S2\nTime = Total Distance / S_rel",
+    "mnemonic": "Opposites Add speeds (+), Same Subtract speeds (-)."
+  },
+  {
+    "id": "FC_06",
+    "category": "Quant Formulas",
+    "subject": "Numerical Ability",
+    "front": "CI vs SI 2-Year Difference",
+    "back": "Difference (CI - SI) = P × (R/100)²\nFor 3 Years: Diff = P × (R/100)² × (3 + R/100)",
+    "mnemonic": "P times (R/100) squared for 2 years!"
+  },
+  {
+    "id": "FC_07",
+    "category": "IAF Ranks",
+    "subject": "Military Aptitude",
+    "front": "Officer Rank Equivalent: IAF Wing Commander",
+    "back": "Army Equivalent: Lieutenant Colonel\nNavy Equivalent: Commander",
+    "mnemonic": "Wing Commander (IAF) = Lt. Col (Army) = Commander (Navy)"
+  },
+  {
+    "id": "FC_08",
+    "category": "IAF Weapons",
+    "subject": "General Awareness",
+    "front": "Astra Missile System",
+    "back": "Type: Beyond Visual Range Air-to-Air Missile (BVRAAM)\nDeveloper: DRDO\nFitted on: Sukhoi Su-30MKI, Tejas",
+    "mnemonic": "Astra = Sky weapon for Air-to-Air combat."
+  }
+]
